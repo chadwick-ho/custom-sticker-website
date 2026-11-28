@@ -1,0 +1,4 @@
+hypothetical_alternative,design,packing_units,labels_per_unit,label_positions,status
+A,SKU-A,2,2500,5000,comparison only
+B,SKU-A,5,1000,5000,comparison only
+C,SKU-A,250,20,5000,comparison only
