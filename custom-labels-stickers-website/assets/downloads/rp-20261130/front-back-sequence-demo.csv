@@ -1,0 +1,9 @@
+hypothetical_case,dispense_position,artwork_revision,expected_revision,match
+correct,1,FRONT-R2,FRONT-R2,True
+correct,2,BACK-R3,BACK-R3,True
+correct,3,FRONT-R2,FRONT-R2,True
+correct,4,BACK-R3,BACK-R3,True
+shifted,1,BACK-R3,FRONT-R2,False
+shifted,2,FRONT-R2,BACK-R3,False
+shifted,3,BACK-R3,FRONT-R2,False
+shifted,4,FRONT-R2,BACK-R3,False
