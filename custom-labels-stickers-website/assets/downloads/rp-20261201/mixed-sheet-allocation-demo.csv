@@ -1,0 +1,7 @@
+hypothetical_layout,artwork,required_pieces,positions_per_sheet,individual_whole_sheets_needed,common_sheet_count,supplied_pieces,surplus_pieces
+A4_B3_C3,A-R1,120,4,30,30,120,0
+A4_B3_C3,B-R2,60,3,20,30,90,30
+A4_B3_C3,C-R1,20,3,7,30,90,70
+A6_B3_C1,A-R1,120,6,20,20,120,0
+A6_B3_C1,B-R2,60,3,20,20,60,0
+A6_B3_C1,C-R1,20,1,20,20,20,0

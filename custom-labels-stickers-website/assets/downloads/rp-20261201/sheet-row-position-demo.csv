@@ -1,0 +1,13 @@
+hypothetical_case,row,drawing_origin_mm,template_origin_mm,error_mm
+constant_origin_offset,1,10,11,1
+constant_origin_offset,2,40,41,1
+constant_origin_offset,3,70,71,1
+constant_origin_offset,4,100,101,1
+constant_origin_offset,5,130,131,1
+constant_origin_offset,6,160,161,1
+pitch_mismatch,1,10,10.0,0.0
+pitch_mismatch,2,40,40.2,0.2
+pitch_mismatch,3,70,70.4,0.4
+pitch_mismatch,4,100,100.6,0.6
+pitch_mismatch,5,130,130.8,0.8
+pitch_mismatch,6,160,161.0,1.0
