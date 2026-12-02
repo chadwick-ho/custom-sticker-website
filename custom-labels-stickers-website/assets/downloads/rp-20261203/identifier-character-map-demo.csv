@@ -1,0 +1,6 @@
+demonstration_string,character_position_after_prefix,character,unicode_codepoint,expected_identity,scope
+DEMO-O0I1l,1,O,U+004F,capital_letter_O,character record only;no human-reading test
+DEMO-O0I1l,2,0,U+0030,digit_zero,character record only;no human-reading test
+DEMO-O0I1l,3,I,U+0049,capital_letter_I,character record only;no human-reading test
+DEMO-O0I1l,4,1,U+0031,digit_one,character record only;no human-reading test
+DEMO-O0I1l,5,l,U+006C,lowercase_letter_l,character record only;no human-reading test

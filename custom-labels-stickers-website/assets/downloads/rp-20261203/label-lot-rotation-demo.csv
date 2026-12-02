@@ -1,0 +1,5 @@
+hypothetical_policy,run_date,required_pieces,allocated_A,allocated_B,outside_assumed_window_before_run,shortage_pieces,remaining_A,remaining_B,scope
+receipt_order,2026-12-04,300,300,0,0,0,300,400,fictional inclusive dates;not stock release
+receipt_order,2026-12-10,800,300,0,400,500,0,400,fictional inclusive dates;not stock release
+earlier_allowed_through,2026-12-04,300,0,300,0,0,600,100,fictional inclusive dates;not stock release
+earlier_allowed_through,2026-12-10,800,600,0,100,200,0,100,fictional inclusive dates;not stock release
