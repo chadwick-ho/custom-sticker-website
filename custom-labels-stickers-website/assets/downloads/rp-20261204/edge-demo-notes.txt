@@ -1,0 +1,7 @@
+Original educational RGBA shapes generated for RP Labels on 2026-12-04.
+No customer or third-party logo. Same circle and alpha channel in both PNG files.
+Clean example: constant teal RGB with a deliberately broad analytic antialiased edge.
+White-matte example: same alpha, but partially transparent pixels are deliberately mixed 93% toward white.
+This exaggerated construction is not exported from Photoshop and does not simulate a physical white ink, material, registration tolerance or press result.
+Compare on contrasting backgrounds. Preserve intentional white artwork and named physical white separations.
+Original editable source: work/rp-dec04/visuals.py in the project archive.

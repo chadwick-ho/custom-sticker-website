@@ -1,0 +1,4 @@
+﻿fictional_record,stored_serial,interpretation_system,returned_calendar_date,status
+DEMO-DATE-01,46752,1900,2027-12-31,correct generated interpretation
+DEMO-DATE-01,45290,1904,2027-12-31,correct generated interpretation
+DEMO-DATE-01,46752,1904,2032-01-01,"deliberately wrong interpretation, not production data"
