@@ -1,0 +1,5 @@
+Original Unicode educational demonstration for RP Labels, 2026-12-05.
+Python Unicode database version 15.0.0. Common e-acute and circled-one examples only; no full Unicode conformance test claimed.
+Café precomposed uses U+00E9; decomposed uses U+0065 U+0301. Both are valid Unicode; original exact strings differ; NFC results agree in this example.
+BATCH ① becomes BATCH 1 under NFKC in this example; this changes the original string and appearance.
+Keep authorized originals; agree any comparison or transformation with the source/receiving owner. No blanket identifier rewrite, font rendering test or RP software capability claimed.

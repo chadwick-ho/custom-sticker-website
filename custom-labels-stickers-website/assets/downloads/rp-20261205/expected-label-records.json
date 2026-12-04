@@ -1,0 +1,31 @@
+{
+  "fictional": true,
+  "encoding": "UTF-8 with BOM",
+  "delimiter": ",",
+  "quotechar": "\"",
+  "header": [
+    "record_id",
+    "display_copy",
+    "artwork_revision",
+    "requested_pieces"
+  ],
+  "physical_text_lines_including_header": 4,
+  "data_records_excluding_header": 2,
+  "fields_per_record": 4,
+  "hypothetical_requested_pieces_total": 300,
+  "records": [
+    {
+      "record_id": "DEMO-ROW-A",
+      "display_copy": "Sample, A\r\nREF \"A\"",
+      "artwork_revision": "ART-A-R1",
+      "requested_pieces": "100"
+    },
+    {
+      "record_id": "DEMO-ROW-B",
+      "display_copy": "Sample B",
+      "artwork_revision": "ART-B-R2",
+      "requested_pieces": "200"
+    }
+  ],
+  "production_order": false
+}

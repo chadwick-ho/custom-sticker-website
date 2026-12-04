@@ -1,0 +1,4 @@
+﻿record_id,display_copy,artwork_revision,requested_pieces
+DEMO-ROW-A,"Sample, A
+REF ""A""",ART-A-R1,100
+DEMO-ROW-B,Sample B,ART-B-R2,200

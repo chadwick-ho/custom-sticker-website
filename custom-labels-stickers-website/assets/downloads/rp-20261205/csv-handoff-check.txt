@@ -1,0 +1,8 @@
+Original fictional CSV demonstration for RP Labels, 2026-12-05.
+UTF-8 with BOM; comma delimiter; double-quote quoting; CRLF record endings; first display_copy also contains CRLF.
+Four physical text lines including the header; two parsed data records; four fields per record.
+DEMO-ROW-A: Sample, A followed by a line break and REF "A"; ART-A-R1; hypothetical requested_pieces100.
+DEMO-ROW-B: Sample B; ART-B-R2; hypothetical requested_pieces200.
+Python csv.DictWriter and DictReader roundtrip matches every field exactly. No Excel or production-label-program test.
+The quantity field is example order data, not automatically a copy-count instruction, accepted MOQ or real order.
+Agree receiver delimiter/quoting/header/encoding/line-break behavior; compare source with imported fields, then actual layout.
