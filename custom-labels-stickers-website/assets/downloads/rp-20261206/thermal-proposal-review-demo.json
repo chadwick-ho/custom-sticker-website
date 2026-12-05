@@ -1,0 +1,38 @@
+{
+  "fictional": true,
+  "proposals": [
+    {
+      "proposal": "DEMO-OFFER-A",
+      "grade": "DEMO-PAPER-A",
+      "wording": "BPA-free",
+      "declared_component": "thermal face paper",
+      "buyer_request": "phenol-free paper under an agreed definition",
+      "open_question": "Different wording; obtain exact scope and requirement-owner decision",
+      "status": "NOT APPROVED"
+    },
+    {
+      "proposal": "DEMO-OFFER-B",
+      "grade": "DEMO-PAPER-B",
+      "wording": "phenol-free",
+      "declared_component": "thermal face paper",
+      "buyer_request": "phenol-free paper under an agreed definition",
+      "open_question": "Obtain definition and supporting basis; confirm paper/finished-label scope",
+      "status": "NOT APPROVED"
+    }
+  ],
+  "proposed_components": {
+    "thermal_face_paper": "Identify actual grade and statement",
+    "adhesive": "Identify actual construction reference",
+    "liner": "Identify actual construction reference",
+    "preprint_or_finish": "Identify if supplied"
+  },
+  "separate_approvals": [
+    "Requirement wording and declared scope",
+    "Actual printer and output",
+    "Relevant handling and container"
+  ],
+  "analytical_results": null,
+  "RP_grade_availability": null,
+  "compliance_or_health_result": null,
+  "approval": false
+}

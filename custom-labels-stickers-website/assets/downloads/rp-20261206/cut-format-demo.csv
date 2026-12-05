@@ -1,0 +1,3 @@
+﻿proposal,feed_length_mm,gap_mm,pitch_mm,liner,equipment_acceptance
+DEMO-GAPPED,20,3,23,continuous; assumed for drawing,not tested
+DEMO-BUTT,20,0,20,continuous; assumed for drawing,not tested

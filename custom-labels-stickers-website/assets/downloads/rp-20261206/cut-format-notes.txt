@@ -1,0 +1,6 @@
+Original fictional cut-format planning examples for RP Labels, 2026-12-06.
+Two conceptual formats:20mm feed-direction face length with3mm gap/repeat23mm, or no gap/repeat20mm.
+Leading-edge origins for four positions:0,23,46,69mm versus0,20,40,60mm. Difference0,3,6,9mm.
+Both drawings assume a continuous intact liner. They do not define production tolerances, a valid sensing method, accepted bleed or machine compatibility.
+These gaps and dimensions are invented arithmetic, not RP products, standard recommended gaps, printer drift measurements or an automatic-dispensing trial.
+Have the actual printer and applicator owners approve the delivered format; quote availability must be confirmed.

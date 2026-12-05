@@ -1,0 +1,6 @@
+Original fictional comparison plan, 2026-12-06.
+ReferenceA/W1is the original held supply, not a known-good accepted control. A and B identify complete constructions; W1 and W2 are placeholders for actual supplier winding instructions.
+A/W2changes one stated dimension; B/W1changes one; B/W2changes two. That arithmetic does not establish controlled physical conditions or causation.
+If facestock, liner, finish, storage history or setup also differ, document them. Do not treat a whole construction change as isolated adhesive chemistry.
+No winding tension, result, replacement quantity, recovery yield or release is supplied. Do not adjust or rewind a roll to imitate this plan.
+Agree actual supplier/packer evaluation, criteria and disposition. Keep original held stock separate from accepting a revised future supply.

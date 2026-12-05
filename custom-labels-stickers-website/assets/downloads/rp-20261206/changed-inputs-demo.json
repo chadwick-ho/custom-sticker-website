@@ -1,0 +1,31 @@
+{
+  "fictional": true,
+  "reference": {
+    "construction": "A",
+    "winding_plan": "W1",
+    "status": "original held roll reference, not accepted control"
+  },
+  "counts": [
+    {
+      "plan_id": "DEMO-A-W1",
+      "changed_stated_dimensions": 0
+    },
+    {
+      "plan_id": "DEMO-A-W2",
+      "changed_stated_dimensions": 1
+    },
+    {
+      "plan_id": "DEMO-B-W1",
+      "changed_stated_dimensions": 1
+    },
+    {
+      "plan_id": "DEMO-B-W2",
+      "changed_stated_dimensions": 2
+    }
+  ],
+  "actual_construction_components": null,
+  "numeric_winding_settings": null,
+  "physical_trial_results": null,
+  "root_cause": null,
+  "production_release": false
+}

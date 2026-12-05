@@ -1,0 +1,5 @@
+﻿plan_id,construction,winding_plan,changed_stated_dimensions_vs_A_W1,role,observed_result,release_decision
+DEMO-A-W1,A,W1,0,original held reference,NOT TESTED,NOT GRANTED
+DEMO-A-W2,A,W2,1,candidate evaluation plan,NOT TESTED,NOT GRANTED
+DEMO-B-W1,B,W1,1,candidate evaluation plan,NOT TESTED,NOT GRANTED
+DEMO-B-W2,B,W2,2,candidate evaluation plan,NOT TESTED,NOT GRANTED
