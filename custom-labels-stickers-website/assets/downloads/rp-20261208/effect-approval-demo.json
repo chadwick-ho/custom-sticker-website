@@ -1,0 +1,21 @@
+{
+  "status": "fictional planning example;not approved",
+  "example_id": "DEMO-AFTER",
+  "required_behavior": "continued observation after defined light exposure ends",
+  "exposure": {
+    "source": "owner must identify actual source",
+    "setup": "owner must specify actual setup",
+    "period": "owner must agree before sampling"
+  },
+  "source_off_event": "record agreed start of after-off interval",
+  "observations": [
+    {
+      "at": "owner-agreed interval",
+      "required": "recognize agreed feature on finished sample",
+      "actual": "not measured",
+      "decision": "pending actual sample review"
+    }
+  ],
+  "construction": "converter must identify proposed finished stack",
+  "capability": "RP availability not confirmed by example"
+}

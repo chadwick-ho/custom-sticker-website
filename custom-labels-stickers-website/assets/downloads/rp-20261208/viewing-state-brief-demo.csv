@@ -1,0 +1,4 @@
+example_id,viewing_state,requested_task,scope_boundary,approval_owner_role,required_evidence,actual_result
+DEMO-VISIBLE,ordinary product presentation,conspicuous decorative color,afterglow not requested,brand/design owner,actual finished color and backing sample,not observed;fictional requirement
+DEMO-UV,designated inspection source on,recognize the agreed feature,ordinary-light visibility must also be agreed,inspection owner,source and reference scope for actual construction,not observed;fictional requirement
+DEMO-AFTER,after defined exposure and source off,mark observable at owner-agreed interval,exposure and after-off interval require agreement,project/sample owner,finished sample plus exposure and observation record,not observed;fictional requirement
