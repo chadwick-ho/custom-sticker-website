@@ -1,0 +1,3 @@
+example_id,template_page,location,authorized_reference,intended_treatment,reopened_file_observation,production_proof_observation,release
+DEMO-B,DEMO-TEMPLATE-R2/page1,product-name field,DEMO-DATA-R3:DEMO-B,required printed label text,not observed,not observed,pending
+DEMO-B,DEMO-TEMPLATE-R2/page1,internal-review field,DEMO-REVIEW-R1,internal control;not product content,not observed,not observed,pending

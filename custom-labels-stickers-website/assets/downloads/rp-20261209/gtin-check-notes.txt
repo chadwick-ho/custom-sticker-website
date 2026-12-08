@@ -1,0 +1,3 @@
+GS1 Kenya publishes example body629104150021. Weighted sum57;check digit3. Arithmetic only;not an RP/customer assignment or production number.
+The deliberate final-digit4 example fails. Do not repair an actual received number silently or infer ownership from a checksum. The data owner controls the full number and SKU mapping.
+No registry query,print-quality verification,barcode grade or sample approval is represented. Keep actual identifiers as text in the controlled handoff.

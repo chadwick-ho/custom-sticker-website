@@ -1,0 +1,11 @@
+{
+  "status": "fictional planning example;not approved",
+  "source": "DEMO-TEMPLATE-R2",
+  "saved_file": "actual saved filename/revision must be recorded",
+  "expected_value": "DEMO-B",
+  "actual_reopened_value": "not observed",
+  "actual_production_export": "not supplied",
+  "actual_returned_proof": "not observed",
+  "release_owner": "designated buyer reviewer",
+  "decision": "pending"
+}

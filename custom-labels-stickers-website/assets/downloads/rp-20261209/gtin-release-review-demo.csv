@@ -1,0 +1,4 @@
+example,value,checksum_observation,item_assignment_observation,action,approval
+GS1 calculator demonstration,6291041500213,arithmetic pass,not an RP product assignment,do not use for production,not approved
+Deliberately altered final digit,6291041500214,arithmetic fail,not evaluated,return unchanged source to data owner,not approved
+Correct checksum but missing mapping,6291041500213,arithmetic pass,no authorized SKU mapping supplied,resolve product mapping separately,not approved
