@@ -1,0 +1,3 @@
+Fictional comparison,not actual liner data or machine trials. Compare same component,property,direction,method,width,units and conditioning.
+Tensile,tear,stiffness and release force are different questions. Do not calculate safe line tension from these records. Ask converter to map MD/CD to finished feed and obtain line-owner approval for actual setup.
+No HERMA or Spinnaker grade is represented as RP stock. No mechanical threshold or passed sample is supplied.

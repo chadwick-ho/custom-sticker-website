@@ -1,0 +1,3 @@
+Fictional comparison only. No measured optical values,supplier grades or passed RP samples are represented.
+Keep brightness,whiteness formula,opacity and visible shade distinct. Record method,specimen and conditions before ranking numbers. A face-material value does not establish finished coverage or color.
+Replace DEMO records with actual provider data and an identified finished sample. Do not infer RP instrument service,availability or a universal acceptance limit.

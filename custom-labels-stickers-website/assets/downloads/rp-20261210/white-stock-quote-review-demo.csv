@@ -1,0 +1,4 @@
+proposal,reported_property,specimen_scope,buyer_task,comparison_status,next_owner_action,actual_result
+DEMO-A,paper brightness;method required,face-paper only,match accepted white appearance,unlike metric to DEMO-B,provider supplies exact basis;buyer reviews finished sample,not observed
+DEMO-B,CIE whiteness;method required,proposed paper grade,match accepted white appearance,not a brightness conversion,provider supplies exact basis;buyer reviews finished sample,not observed
+DEMO-C,bright white wording only,finished construction not identified,hide actual dark container,coverage not demonstrated,converter identifies stack and applied sample scope,not observed

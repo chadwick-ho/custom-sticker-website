@@ -1,0 +1,5 @@
+example,component,property,direction,evidence_scope,comparison_disposition,actual_trial
+DEMO-BASE,accepted liner,tensile strength,MD,"method,width,units and conditioning required",retain baseline;await matched candidate evidence,not observed
+DEMO-CANDIDATE,proposed liner,tensile strength,CD,different axis from baseline,do not rank against baseline MD value,not observed
+DEMO-TEAR,proposed liner,tear,MD,different property from tensile,keep separate;request actual method,not observed
+DEMO-FACE,facestock,tensile stress,MD,wrong component for liner comparison,request liner-specific evidence,not observed
