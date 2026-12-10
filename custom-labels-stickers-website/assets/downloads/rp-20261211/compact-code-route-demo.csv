@@ -1,0 +1,4 @@
+example,current_key_status,proposed_route,missing_approval,next_action,release
+DEMO-TWELVE,owner-approved GTIN-12 source required,UPC-E eligibility review,encoding eligibility and partner acceptance,barcode owner reviews full key before compact art,pending
+DEMO-EIGHT,assigned GTIN-8 source required,EAN-8 proposal,item mapping and partner acceptance,data owner supplies allocation;converter supplies complete footprint,pending
+DEMO-UNRESOLVED,no compact route approved,retain or rearrange complete accepted symbol,usable placement and actual sample,review panel and sellable unit;do not delete digits,pending

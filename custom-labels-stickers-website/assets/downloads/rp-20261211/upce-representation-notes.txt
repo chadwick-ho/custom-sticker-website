@@ -1,0 +1,3 @@
+GS1 published example only: not an RP/customer product assignment.
+UPC-E display 01234558 represents GTIN-12 012345000058. The 14-character form of the full key is 00012345000058. Direct padding of the compact display gives 00000001234558, which is deliberately shown as the wrong operation.
+No actual scanner result, configuration change,registry lookup orphysical verification is represented. Workbook identifier cells are strings;JSON preserves exact strings. Keep columns as text in any later import.

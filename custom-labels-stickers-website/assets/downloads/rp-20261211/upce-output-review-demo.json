@@ -1,0 +1,12 @@
+{
+  "status": "published-example string relationship;not a scan trial",
+  "source": "GS1 retail guideline Table 4-2",
+  "compact_display": "01234558",
+  "full_gtin12": "012345000058",
+  "expected_14digit_representation": "00012345000058",
+  "deliberately_wrong_direct_padding": "00000001234558",
+  "actual_raw_scanner_output": "not observed",
+  "actual_saved_field": "not observed",
+  "reader_configuration": "actual owner must identify",
+  "release": "pending actual system/data review"
+}

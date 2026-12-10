@@ -1,0 +1,3 @@
+Fictional planning examples, not product allocations,working barcode art or accepted retail specifications.
+UPC-E and EAN-8 require different identifier decisions. Have the authorized owner resolve eligibility/allocation and partner requirements before requesting complete symbol artwork. No universal size,quote price or RP barcode assignment service is supplied.
+Keep item identity,data output and physical print quality as distinct approvals.
