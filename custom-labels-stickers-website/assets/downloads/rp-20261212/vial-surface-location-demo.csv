@@ -1,0 +1,4 @@
+fictional_reference,manufacturer_location_record,exterior_label_zone,next_action,adhesion_result
+DEMO-INNER,inner treatment stated;actual document required,not identified by inner-treatment statement,obtain exterior information and actual vial,not tested
+DEMO-OUTER,outer treatment stated;actual document required,coverage map required,compare actual supplied vial with controlled label,not tested
+DEMO-UNKNOWN,location unspecified,unresolved,return location question to container supplier,not tested

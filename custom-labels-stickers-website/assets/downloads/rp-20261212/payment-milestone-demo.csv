@@ -1,0 +1,3 @@
+fictional_order,revision,currency,order_total,allocated_payment,arithmetic_remainder,payment_due_event,proof_release,production_confirmation
+DEMO-LABEL,R1,USD,1000,400,600,actual parties must agree,pending exact file,not booked
+DEMO-LABEL,R2,USD,1120,400,720,reconfirm after accepted change,pending revised file,not booked

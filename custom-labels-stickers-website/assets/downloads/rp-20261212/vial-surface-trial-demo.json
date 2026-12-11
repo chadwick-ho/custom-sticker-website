@@ -1,0 +1,15 @@
+{
+  "status": "Fictional planned comparison;no real samples or results",
+  "vials": [
+    "DEMO-INNER",
+    "DEMO-OUTER"
+  ],
+  "actual_manufacturer_references": "required",
+  "exterior_maps": "required",
+  "same_label_revision": "actual revision required",
+  "application_and_dwell": "owner-agreed route required",
+  "process_history": "actual records required",
+  "observations": null,
+  "release": "pending",
+  "surface_stripping_or_solvent_instruction": null
+}

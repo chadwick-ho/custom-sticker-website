@@ -1,0 +1,17 @@
+{
+  "scope": "Fictional arithmetic only;not RP terms,price,payment evidence or instruction",
+  "order": "DEMO-LABEL",
+  "old_revision": "R1",
+  "new_revision": "R2",
+  "currency": "USD",
+  "old_total": 1000,
+  "revised_total": 1120,
+  "allocated_payment": 400,
+  "old_remainder": 600,
+  "revised_remainder": 720,
+  "change_approval": "not observed",
+  "due_event": "actual agreement required",
+  "fees_and_credits": "not represented",
+  "bank_details": null,
+  "production_release": "not confirmed"
+}
