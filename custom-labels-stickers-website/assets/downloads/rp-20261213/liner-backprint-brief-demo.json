@@ -1,0 +1,15 @@
+{
+  "status": "Fictional planning example;not confirmed service or print result",
+  "message": "DEMO: Match roll DEMO-ROLL-A with approved artwork DEMO-ART-R3 before loading.",
+  "reader": "packer",
+  "reading_stage": "before liner disposal",
+  "surface": "proposed liner back",
+  "label_face_view": "actual artwork required",
+  "liner_back_view": "actual artwork required",
+  "web_entry": "equipment owner to identify",
+  "sensing_reference": "not specified;equipment owner required",
+  "liner_grade_and_print_process": "converter to confirm",
+  "quantity": "actual per-design request required",
+  "trial": "not performed",
+  "release": "pending"
+}

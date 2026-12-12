@@ -1,0 +1,14 @@
+{
+  "status": "Fictional identity mismatch;not a certificate or measured report",
+  "requested_file": "DEMO-ART-R3",
+  "evaluation_file": "DEMO-ART-R2",
+  "actual_proof_id": "required",
+  "simulated_condition": "provider to identify",
+  "proof_system_and_substrate": "provider to identify",
+  "measurement_condition": "provider to identify where relevant",
+  "control_strip": "not supplied or measured",
+  "actual_result": null,
+  "review_action": "resolve revision and coverage before acceptance",
+  "finished_material_effects": "separate applied-sample scope",
+  "release": "pending"
+}
