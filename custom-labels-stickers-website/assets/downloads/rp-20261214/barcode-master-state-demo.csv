@@ -1,0 +1,4 @@
+fictional_case,source_state,proposed_route,next_action,adjustment_amount,release
+DEMO-KNOWN,prior adjustment identified for ROUTE-A,ROUTE-A to be confirmed,prepress confirms current process and proof,not supplied,pending
+DEMO-CHANGE,master identified for ROUTE-A,ROUTE-B proposed,qualified owner reviews process change;no automatic reuse,not supplied,pending
+DEMO-UNKNOWN,source history unresolved,actual process required,obtain original master and compensation history,not supplied,pending

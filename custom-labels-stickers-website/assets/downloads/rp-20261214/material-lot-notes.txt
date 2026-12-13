@@ -1,0 +1,3 @@
+Fictional planning cases only. Typical grade values,an identified lot result and a declaration are different evidence scopes;read the actual document rather than its title alone.
+No RP lot,certificate,method,result,acceptance limit or compliance status is represented. Infor is a software-specific report example,not a required label-industry system. The Avery sheet is a product-specific typical-data example,not RP supply or approval.
+A matching lot identity does not establish finished-label application performance.

@@ -1,0 +1,13 @@
+{
+  "status": "Fictional discrepancy;not a certificate or actual test",
+  "requested_material": "DEMO-MAT-A",
+  "requested_lot": "DEMO-LOT-A",
+  "document_lot": "DEMO-LOT-B",
+  "converted_job": "DEMO-JOB-7",
+  "finished_roll": "DEMO-R01",
+  "actual_issuer_and_method": "required",
+  "actual_results": null,
+  "review_action": "resolve input/output and document identity before relying on the result",
+  "finished_label_application": "not assessed",
+  "release": "pending"
+}

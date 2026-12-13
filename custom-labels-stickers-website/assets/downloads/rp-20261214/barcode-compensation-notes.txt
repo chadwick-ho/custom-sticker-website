@@ -1,0 +1,3 @@
+Fictional master-control examples only. No working barcode,universal BWR amount,printer setting or quality grade is supplied.
+Separate the physical symbol requirement,prior compensation state and actual print process. One responsible owner must identify any proposed change and the physical evidence required. Do not squeeze the whole symbol or apply an unknown second adjustment.
+This linear-barcode handoff does not prescribe QR/DataMatrix controls or an RP barcode-generation or verification service.

@@ -1,0 +1,4 @@
+fictional_case,document_scope,requested_lot,document_lot,decision,actual_test_result
+DEMO-GRADE,typical grade data,DEMO-LOT-A,not lot-specific,does not establish supplied-lot result,not supplied
+DEMO-MISMATCH,claimed lot record,DEMO-LOT-A,DEMO-LOT-B,resolve product/lot mapping before reliance,not supplied
+DEMO-IDENTITY,matching identity only,DEMO-LOT-A,DEMO-LOT-A,review property/method/specimen and agreed criterion separately,not supplied
