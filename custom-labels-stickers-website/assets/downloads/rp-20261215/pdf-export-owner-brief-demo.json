@@ -1,0 +1,18 @@
+{
+  "status": "Fictional request;no actual PDF inspected",
+  "file": "DEMO-PRINT-R4.pdf",
+  "purpose": "production export for converter acceptance",
+  "native_Illustrator_data": "unknown",
+  "owner_action": "identify actual export settings and included content;return agreed file",
+  "font_handling": "actual license and accepted route required",
+  "receiver_check": [
+    "exact revision",
+    "approved copy",
+    "dimensions",
+    "images",
+    "special separations"
+  ],
+  "edit_permission": "actual project agreement required",
+  "confidentiality": "not established by PDF extension",
+  "production_release": "pending"
+}
