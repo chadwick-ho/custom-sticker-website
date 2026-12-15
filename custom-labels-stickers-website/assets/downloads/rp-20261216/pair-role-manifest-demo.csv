@@ -1,0 +1,13 @@
+fictional_scenario,pair_id,component_role,physical_quantity,status
+EXPECTED,DEMO-A,CARD,1,fictional alternative;no physical shipment inspected
+EXPECTED,DEMO-A,CARTON,1,fictional alternative;no physical shipment inspected
+EXPECTED,DEMO-B,CARD,1,fictional alternative;no physical shipment inspected
+EXPECTED,DEMO-B,CARTON,1,fictional alternative;no physical shipment inspected
+CORRECT_PROPOSED,DEMO-A,CARD,1,fictional alternative;no physical shipment inspected
+CORRECT_PROPOSED,DEMO-A,CARTON,1,fictional alternative;no physical shipment inspected
+CORRECT_PROPOSED,DEMO-B,CARD,1,fictional alternative;no physical shipment inspected
+CORRECT_PROPOSED,DEMO-B,CARTON,1,fictional alternative;no physical shipment inspected
+INCORRECT_PROPOSED,DEMO-A,CARD,1,fictional alternative;no physical shipment inspected
+INCORRECT_PROPOSED,DEMO-A,CARD,1,fictional alternative;no physical shipment inspected
+INCORRECT_PROPOSED,DEMO-B,CARD,1,fictional alternative;no physical shipment inspected
+INCORRECT_PROPOSED,DEMO-B,CARTON,1,fictional alternative;no physical shipment inspected

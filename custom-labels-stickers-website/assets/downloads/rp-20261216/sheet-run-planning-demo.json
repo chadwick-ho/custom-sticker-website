@@ -1,0 +1,16 @@
+{
+  "status": "Fictional scheduling example;no printer test or savings measured",
+  "positions_per_sheet": 12,
+  "current_need": 5,
+  "later_need": 7,
+  "conditions_for_consolidation": [
+    "same approved artwork revision",
+    "same qualified stock and layout",
+    "both data sets available before printing",
+    "device/media route accepted"
+  ],
+  "if_later_data_unknown": "Keep jobs separate and plan fresh stock or a separately qualified alternative",
+  "actual_stock_reference": "to confirm",
+  "actual_device_reference": "to confirm",
+  "acceptance": "pending"
+}

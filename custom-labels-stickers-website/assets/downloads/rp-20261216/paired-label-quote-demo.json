@@ -1,0 +1,25 @@
+{
+  "status": "Fictional inquiry;not an RP quote,capability approval or production allocation",
+  "complete_sets_requested": 100,
+  "pair_identities_requested": 100,
+  "roles": [
+    {
+      "role": "CARD",
+      "pieces": 100,
+      "artwork": "DEMO-CARD-R1",
+      "surface": "actual card reference required"
+    },
+    {
+      "role": "CARTON",
+      "pieces": 100,
+      "artwork": "DEMO-CARTON-R2",
+      "surface": "actual carton reference required"
+    }
+  ],
+  "total_physical_label_pieces": 200,
+  "pair_rule": "one CARD and one CARTON for each buyer-approved pair identity",
+  "delivery_arrangement": "supplier proposal and packer confirmation required",
+  "inspection": "actual scope and evidence to agree",
+  "replacement_rule": "data-owner authorization required",
+  "release": "pending"
+}

@@ -1,0 +1,3 @@
+Fictional scope only. Compare each scenario separately;EXPECTED,CORRECT_PROPOSED and INCORRECT_PROPOSED are alternatives,not one production list.
+The incorrect four-piece scenario repeats DEMO-A/CARD and omits DEMO-A/CARTON. A correct overall total does not demonstrate complete pairs. Compare the count for each approved pair ID and component role,then inspect the physical supply under the actual agreed scope.
+Do not delete legitimate paired references to satisfy a one-label-per-ID checker. No live serials,authentication database,actual shipment or RP paired-delivery service is supplied here. Confirm quote,layout,packing and replacement responsibilities.

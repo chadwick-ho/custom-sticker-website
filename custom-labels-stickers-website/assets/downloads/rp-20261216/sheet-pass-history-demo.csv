@@ -1,0 +1,4 @@
+fictional_sheet,prior_print_passes,labels_removed,blank_positions,actual_device_media_acceptance,next_action
+DEMO-FRESH,0,none,12,not established,check exact stock/device instructions before first pass
+DEMO-PRINTED,1,none,7,no second-pass permission established,plan fresh stock for next job;do not infer reuse from blank cells
+DEMO-PEELED,1,5,7,no second-pass permission established,segregate from fresh feed stock;do not repair with tape
