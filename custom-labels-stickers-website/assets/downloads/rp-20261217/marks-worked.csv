@@ -1,0 +1,4 @@
+scenario,view,read_feature,review_item,equipment_evidence,disposition
+DEMO-GAP,loaded web,gap,Confirm the gap and liner construction,Actual manual and roll sample required,Pending
+DEMO-MARK,reverse with named edge and feed arrow,reflective black mark,"Confirm mark geometry, lateral track and clear background",Actual manual and finished roll required,Pending
+DEMO-CODE,matching face view,printed code panel,Compare output positions through restart,Actual sequence of printed specimens required,Pending

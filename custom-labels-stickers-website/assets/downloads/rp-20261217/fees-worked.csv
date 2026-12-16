@@ -1,0 +1,3 @@
+scenario,currency,invoice_due,amount_sent,sender_fee_separately_debited,route_deduction,credited,total_buyer_debit,review_scope
+DEMO-NO-DEDUCTION,USD,600,600,12,0,600,612,Request invoice allocation confirmation
+DEMO-DEDUCTION,USD,600,600,12,15,585,612,Confirm charge treatment and any USD 15 difference under the accepted terms

@@ -1,0 +1,2 @@
+Compare identified finished saleable items at the same packaging level. Use the approved measurement basis and the applicable GS1 rule. Example dimensions are fictional and leave product identity approval to the actual owner.
+Keep the approved code, dieline, label proof and first applicable pack lot connected. Send the proposed print specification to RP for confirmation.

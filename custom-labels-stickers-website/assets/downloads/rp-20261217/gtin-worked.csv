@@ -1,0 +1,4 @@
+scenario,measure,old,proposed,unit,absolute_change_pct,review_scope
+DEMO-TALL,height,100,124,mm,24,Brand owner reviews greater-than-20% trigger and upper levels
+DEMO-HEAVY,gross weight,180,225,g,25,Brand owner reviews gross-weight trigger
+DEMO-CAP,width,60,66,mm,10,"Remaining axes, weight and other rules still open"

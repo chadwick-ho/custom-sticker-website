@@ -1,0 +1,11 @@
+{
+  "status": "Fictional reconciliation example",
+  "invoice_reference": "DEMO-ORDER-R2-M2",
+  "currency": "USD",
+  "amount_due": 600,
+  "amount_remitted": 600,
+  "recorded_credit_example": 585,
+  "fee_responsibility": "Obtain both parties accepted terms and bank records",
+  "invoice_allocation": "Supplier finance confirmation pending",
+  "production_release": "Separate supplier decision pending"
+}

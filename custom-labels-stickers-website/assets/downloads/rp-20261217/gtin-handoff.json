@@ -1,0 +1,16 @@
+{
+  "status": "Fictional purchase brief, release pending",
+  "old_pack": "DEMO-BOTTLE-R1",
+  "new_pack": "DEMO-BOTTLE-R2",
+  "measurements": {
+    "old_height_mm": 100,
+    "proposed_height_mm": 124,
+    "other_dimensions": "Obtain actual comparisons",
+    "gross_weight": "Obtain actual comparison"
+  },
+  "identifier_decision": "Brand product data owner approval required",
+  "retail_barcode_artwork": "Await approved value",
+  "higher_level_labels": "Map existing affected levels with data owner",
+  "cutover_lot": "To be agreed",
+  "old_roll_disposition": "Packer to identify remaining inventory and authorized use"
+}
