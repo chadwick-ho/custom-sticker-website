@@ -1,0 +1,3 @@
+cohort,bottle,artwork_on_roll,pack_record,claim_disposition,stock_action
+A,Bottle A,R01,A-421,example approved for exact pack,Allocate matching roll only
+B,Bottle B,R01,B-610,example evidence pending,Hold allocation and quote approved revision once released

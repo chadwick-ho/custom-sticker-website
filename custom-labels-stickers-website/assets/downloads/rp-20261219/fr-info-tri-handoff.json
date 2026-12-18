@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "market",
+    "pack_components",
+    "placement",
+    "revision",
+    "quantity",
+    "release_state"
+  ],
+  "records": [
+    {
+      "market": "France",
+      "pack_components": "jar, cap, retail carton",
+      "placement": "carton panel C",
+      "revision": "FR-C02",
+      "quantity": "6000",
+      "release_state": "example approved placement"
+    },
+    {
+      "market": "Other approved market",
+      "pack_components": "jar, cap, retail carton",
+      "placement": "market owner review",
+      "revision": "BASE-C01",
+      "quantity": "14000",
+      "release_state": "example separate file"
+    }
+  ]
+}

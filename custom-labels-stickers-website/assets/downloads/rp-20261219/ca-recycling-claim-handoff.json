@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "cohort",
+    "bottle",
+    "artwork_on_roll",
+    "pack_record",
+    "claim_disposition",
+    "stock_action"
+  ],
+  "records": [
+    {
+      "cohort": "A",
+      "bottle": "Bottle A",
+      "artwork_on_roll": "R01",
+      "pack_record": "A-421",
+      "claim_disposition": "example approved for exact pack",
+      "stock_action": "Allocate matching roll only"
+    },
+    {
+      "cohort": "B",
+      "bottle": "Bottle B",
+      "artwork_on_roll": "R01",
+      "pack_record": "B-610",
+      "claim_disposition": "example evidence pending",
+      "stock_action": "Hold allocation and quote approved revision once released"
+    }
+  ]
+}

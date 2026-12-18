@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "destination",
+    "seller_role",
+    "sku_placeholder",
+    "units",
+    "artwork",
+    "release_status"
+  ],
+  "records": [
+    {
+      "destination": "Retail",
+      "seller_role": "Brand",
+      "sku_placeholder": "RETAIL-DEMO",
+      "units": "8000",
+      "artwork": "BASE-R02",
+      "release_status": "example retail approved"
+    },
+    {
+      "destination": "US FBA",
+      "seller_role": "Reseller",
+      "sku_placeholder": "FBA-DEMO",
+      "units": "2000",
+      "artwork": "OVERLAY-PENDING",
+      "release_status": "example hold for exact live SKU"
+    }
+  ]
+}

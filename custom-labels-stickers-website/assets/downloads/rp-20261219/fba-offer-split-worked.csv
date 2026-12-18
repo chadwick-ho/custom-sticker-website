@@ -1,0 +1,3 @@
+destination,seller_role,sku_placeholder,units,artwork,release_status
+Retail,Brand,RETAIL-DEMO,8000,BASE-R02,example retail approved
+US FBA,Reseller,FBA-DEMO,2000,OVERLAY-PENDING,example hold for exact live SKU

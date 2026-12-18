@@ -1,0 +1,3 @@
+market,pack_components,placement,revision,quantity,release_state
+France,"jar, cap, retail carton",carton panel C,FR-C02,6000,example approved placement
+Other approved market,"jar, cap, retail carton",market owner review,BASE-C01,14000,example separate file
