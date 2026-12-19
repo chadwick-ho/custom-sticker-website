@@ -1,0 +1,4 @@
+scenario,sku,operator_record,origin_record,artwork_ref,decision
+Unchanged sourcing and packing,DEMO-ORGANIC-A,OP-01,ORIGIN-01,EU-A-R03,Check current approval then release
+New packing operator,DEMO-ORGANIC-A,OP-02,ORIGIN-01,EU-A-R04,Hold until code and final proof confirmed
+Revised ingredient sourcing,DEMO-ORGANIC-B,OP-01,ORIGIN-02,EU-B-R02,Hold until origin wording approved

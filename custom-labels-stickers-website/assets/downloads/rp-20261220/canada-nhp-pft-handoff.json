@@ -1,0 +1,32 @@
+{
+  "example": true,
+  "fields": [
+    "project_window",
+    "physical_pack",
+    "copy_file",
+    "use_target",
+    "usable_roll_stock",
+    "print_quantity",
+    "owner_action"
+  ],
+  "records": [
+    {
+      "project_window": "Current approved layout",
+      "physical_pack": "bottle and retail carton",
+      "copy_file": "DEMO-C03",
+      "use_target": "4500",
+      "usable_roll_stock": "1000",
+      "print_quantity": "3500",
+      "owner_action": "Verify released use window and stock IDs"
+    },
+    {
+      "project_window": "First new-layout lot",
+      "physical_pack": "bottle and retail carton",
+      "copy_file": "DEMO-C04",
+      "use_target": "2000",
+      "usable_roll_stock": "0",
+      "print_quantity": "2000",
+      "owner_action": "Release proof and assign first packaging lot"
+    }
+  ]
+}

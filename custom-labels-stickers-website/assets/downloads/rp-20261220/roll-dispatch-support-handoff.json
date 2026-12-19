@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "option",
+    "deck",
+    "bearers",
+    "loose_blocking",
+    "review_status",
+    "quote_inputs"
+  ],
+  "records": [
+    {
+      "option": "A",
+      "deck": "Processed plywood",
+      "bearers": "Solid wood",
+      "loose_blocking": "Unknown",
+      "review_status": "Confirm complete build and regulated material evidence",
+      "quote_inputs": "Pallet supplier, gross mass, packed dimensions"
+    },
+    {
+      "option": "B",
+      "deck": "No pallet in proposed carton route",
+      "bearers": "None declared",
+      "loose_blocking": "None declared",
+      "review_status": "Confirm through all handling stages and receiving limits",
+      "quote_inputs": "Carton count, packed dimensions, carrier handling"
+    }
+  ]
+}

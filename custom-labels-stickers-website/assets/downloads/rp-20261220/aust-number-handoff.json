@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "route",
+    "retail_configuration",
+    "file",
+    "qty",
+    "review_owner",
+    "what_to_verify"
+  ],
+  "records": [
+    {
+      "route": "Integrated artwork",
+      "retail_configuration": "bottle sold without carton",
+      "file": "DEMO-AU-02",
+      "qty": "2400",
+      "review_owner": "Sponsor",
+      "what_to_verify": "Correct prefix and number on actual-size proof"
+    },
+    {
+      "route": "Adjacent number sticker",
+      "retail_configuration": "bottle and primary pack",
+      "file": "DEMO-AU-STK-01",
+      "qty": "600",
+      "review_owner": "Sponsor and packer",
+      "what_to_verify": "Correct face, relation to main label and applied proof"
+    }
+  ]
+}

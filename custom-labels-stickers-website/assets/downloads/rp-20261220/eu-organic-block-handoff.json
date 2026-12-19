@@ -1,0 +1,37 @@
+{
+  "example": true,
+  "fields": [
+    "scenario",
+    "sku",
+    "operator_record",
+    "origin_record",
+    "artwork_ref",
+    "decision"
+  ],
+  "records": [
+    {
+      "scenario": "Unchanged sourcing and packing",
+      "sku": "DEMO-ORGANIC-A",
+      "operator_record": "OP-01",
+      "origin_record": "ORIGIN-01",
+      "artwork_ref": "EU-A-R03",
+      "decision": "Check current approval then release"
+    },
+    {
+      "scenario": "New packing operator",
+      "sku": "DEMO-ORGANIC-A",
+      "operator_record": "OP-02",
+      "origin_record": "ORIGIN-01",
+      "artwork_ref": "EU-A-R04",
+      "decision": "Hold until code and final proof confirmed"
+    },
+    {
+      "scenario": "Revised ingredient sourcing",
+      "sku": "DEMO-ORGANIC-B",
+      "operator_record": "OP-01",
+      "origin_record": "ORIGIN-02",
+      "artwork_ref": "EU-B-R02",
+      "decision": "Hold until origin wording approved"
+    }
+  ]
+}

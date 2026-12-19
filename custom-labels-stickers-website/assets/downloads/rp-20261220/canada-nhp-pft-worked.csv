@@ -1,0 +1,3 @@
+project_window,physical_pack,copy_file,use_target,usable_roll_stock,print_quantity,owner_action
+Current approved layout,bottle and retail carton,DEMO-C03,4500,1000,3500,Verify released use window and stock IDs
+First new-layout lot,bottle and retail carton,DEMO-C04,2000,0,2000,Release proof and assign first packaging lot
