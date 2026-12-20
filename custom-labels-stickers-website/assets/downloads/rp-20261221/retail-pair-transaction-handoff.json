@@ -1,0 +1,33 @@
+{
+  "example": true,
+  "fields": [
+    "trial",
+    "observed_outcome",
+    "physical_proof",
+    "checkout_record",
+    "release"
+  ],
+  "records": [
+    {
+      "trial": "Single pass",
+      "observed_outcome": "Expected example item once",
+      "physical_proof": "Identified bottle and file",
+      "checkout_record": "Scanner profile and host result",
+      "release": "Release only after retailer signoff"
+    },
+    {
+      "trial": "Both detected",
+      "observed_outcome": "Two sale lines",
+      "physical_proof": "Same proof revision",
+      "checkout_record": "Attach the test transaction",
+      "release": "Hold paired artwork"
+    },
+    {
+      "trial": "Print verify only",
+      "observed_outcome": "No finished POS transaction checked",
+      "physical_proof": "Same proof revision",
+      "checkout_record": "Missing host result",
+      "release": "Keep paired artwork pending"
+    }
+  ]
+}

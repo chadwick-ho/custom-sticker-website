@@ -1,0 +1,4 @@
+sample,approved_product_type,panel_geometry,sfci_required,artwork_action,state
+P-A,Illustrative supplemented food,tall,yes,Verify upper half and directory format; ship only approved print,Example pending approval
+P-B,Illustrative supplemented food,wide,yes,Verify right half and actual-size proof,Example pending approval
+P-C,Illustrative supplemented food,tall,no,Use approved SFFt and remove identifier placeholder,Example pending approval

@@ -1,0 +1,4 @@
+trial,observed_outcome,physical_proof,checkout_record,release
+Single pass,Expected example item once,Identified bottle and file,Scanner profile and host result,Release only after retailer signoff
+Both detected,Two sale lines,Same proof revision,Attach the test transaction,Hold paired artwork
+Print verify only,No finished POS transaction checked,Same proof revision,Missing host result,Keep paired artwork pending

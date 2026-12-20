@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "revision",
+    "applied_label_material",
+    "label_area_cm2",
+    "assessed_surface_cm2",
+    "coverage_pct",
+    "evidence_status"
+  ],
+  "records": [
+    {
+      "revision": "A",
+      "applied_label_material": "PP film on HDPE",
+      "label_area_cm2": "110",
+      "assessed_surface_cm2": "160",
+      "coverage_pct": "68.8",
+      "evidence_status": "Illustrative sortation criterion triggered; review wash evidence"
+    },
+    {
+      "revision": "B",
+      "applied_label_material": "PP film on HDPE",
+      "label_area_cm2": "75",
+      "assessed_surface_cm2": "160",
+      "coverage_pct": "46.9",
+      "evidence_status": "Illustrative sortation criterion not triggered; review wash evidence"
+    }
+  ]
+}

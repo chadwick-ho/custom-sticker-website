@@ -1,0 +1,1 @@
+Illustrative trial worksheet. Substitute real retailer trial procedure, actual GTIN, code assets, hardware and configuration versions, sample rev, transaction record and quantity. Never infer retailer release from a phone reader.

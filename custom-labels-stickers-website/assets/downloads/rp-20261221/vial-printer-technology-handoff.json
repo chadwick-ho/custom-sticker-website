@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "line",
+    "head",
+    "ribbon_grade",
+    "face_stock",
+    "sample_state",
+    "order_gate"
+  ],
+  "records": [
+    {
+      "line": "A",
+      "head": "Flat head",
+      "ribbon_grade": "Provided by line owner",
+      "face_stock": "Identified DEMO stock",
+      "sample_state": "Applied proof pending",
+      "order_gate": "Hold shared stock"
+    },
+    {
+      "line": "B",
+      "head": "Near edge",
+      "ribbon_grade": "Provided by line owner",
+      "face_stock": "Identified DEMO stock",
+      "sample_state": "Applied proof pending",
+      "order_gate": "Trial both or allocate separate construction"
+    }
+  ]
+}

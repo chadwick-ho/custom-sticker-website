@@ -1,0 +1,37 @@
+{
+  "example": true,
+  "fields": [
+    "sample",
+    "approved_product_type",
+    "panel_geometry",
+    "sfci_required",
+    "artwork_action",
+    "state"
+  ],
+  "records": [
+    {
+      "sample": "P-A",
+      "approved_product_type": "Illustrative supplemented food",
+      "panel_geometry": "tall",
+      "sfci_required": "yes",
+      "artwork_action": "Verify upper half and directory format; ship only approved print",
+      "state": "Example pending approval"
+    },
+    {
+      "sample": "P-B",
+      "approved_product_type": "Illustrative supplemented food",
+      "panel_geometry": "wide",
+      "sfci_required": "yes",
+      "artwork_action": "Verify right half and actual-size proof",
+      "state": "Example pending approval"
+    },
+    {
+      "sample": "P-C",
+      "approved_product_type": "Illustrative supplemented food",
+      "panel_geometry": "tall",
+      "sfci_required": "no",
+      "artwork_action": "Use approved SFFt and remove identifier placeholder",
+      "state": "Example pending approval"
+    }
+  ]
+}
