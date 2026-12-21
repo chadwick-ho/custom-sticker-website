@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "case",
+    "tested_item",
+    "pack_use",
+    "placement_document",
+    "open_question",
+    "action"
+  ],
+  "records": [
+    {
+      "case": "Example A",
+      "tested_item": "Unprinted label face",
+      "pack_use": "External bottle label",
+      "placement_document": "To be supplied",
+      "open_question": "Coverage of inks and finish",
+      "action": "Request finished construction evidence"
+    },
+    {
+      "case": "Example B",
+      "tested_item": "Identified finished label",
+      "pack_use": "Label on proposed EU pack",
+      "placement_document": "To be supplied",
+      "open_question": "Applicability and placement evidence",
+      "action": "Manufacturer or importer reviews complete pack and date"
+    }
+  ]
+}

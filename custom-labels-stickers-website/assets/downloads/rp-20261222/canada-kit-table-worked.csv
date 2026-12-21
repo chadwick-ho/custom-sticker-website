@@ -1,0 +1,3 @@
+case,approved_typical_serving,variant_data,outer_table_review,caution_decision
+A,One item,Required values differ,Use aggregate layout per reviewer,Review outer package
+B,More than one item,Use approved supplied data,Compare aggregate and permitted composite formatting,Review outer package

@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "destination",
+    "approved_line_ref",
+    "finished_qty",
+    "artwork",
+    "carton_id",
+    "authorisation"
+  ],
+  "records": [
+    {
+      "destination": "Great Britain",
+      "approved_line_ref": "DEMO-GB-LINE",
+      "finished_qty": "3000",
+      "artwork": "GB-DEMO-r2",
+      "carton_id": "GB-L2",
+      "authorisation": "Example only"
+    },
+    {
+      "destination": "Northern Ireland",
+      "approved_line_ref": "DEMO-NI-LINE",
+      "finished_qty": "1200",
+      "artwork": "NI-DEMO-r3",
+      "carton_id": "NI-L3",
+      "authorisation": "Example only"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "scenario",
+    "sku",
+    "portion_units_per_day",
+    "approved_example_mg_per_unit",
+    "daily_mg",
+    "artwork_state"
+  ],
+  "records": [
+    {
+      "scenario": "A",
+      "sku": "EU-DEMO-A",
+      "portion_units_per_day": "1",
+      "approved_example_mg_per_unit": "8",
+      "daily_mg": "8",
+      "artwork_state": "Illustrative proof only"
+    },
+    {
+      "scenario": "B",
+      "sku": "EU-DEMO-B",
+      "portion_units_per_day": "2",
+      "approved_example_mg_per_unit": "8",
+      "daily_mg": "16",
+      "artwork_state": "Illustrative proof only"
+    }
+  ]
+}

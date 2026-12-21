@@ -1,0 +1,26 @@
+{
+  "example": true,
+  "fields": [
+    "case",
+    "approved_typical_serving",
+    "variant_data",
+    "outer_table_review",
+    "caution_decision"
+  ],
+  "records": [
+    {
+      "case": "A",
+      "approved_typical_serving": "One item",
+      "variant_data": "Required values differ",
+      "outer_table_review": "Use aggregate layout per reviewer",
+      "caution_decision": "Review outer package"
+    },
+    {
+      "case": "B",
+      "approved_typical_serving": "More than one item",
+      "variant_data": "Use approved supplied data",
+      "outer_table_review": "Compare aggregate and permitted composite formatting",
+      "caution_decision": "Review outer package"
+    }
+  ]
+}
