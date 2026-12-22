@@ -1,0 +1,4 @@
+scenario,first_labels,repeat_labels_each,repeat_releases,planned_labels,total_cost_formula,condition
+Launch only,5000,5000,0,5000,Actual first order total,Quotes share the same scope and currency
+Launch plus one unchanged repeat,5000,5000,1,10000,Actual first total plus actual repeat total,Repeat quote valid and unchanged specified work
+Launch plus two unchanged repeats,5000,5000,2,15000,Actual first total plus twice actual repeat total,Both repeat releases follow their agreed price and scope

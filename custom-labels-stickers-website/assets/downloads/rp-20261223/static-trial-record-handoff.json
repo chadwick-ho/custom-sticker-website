@@ -1,0 +1,32 @@
+{
+  "example": true,
+  "fields": [
+    "window",
+    "roll",
+    "setup_ref",
+    "observed_units",
+    "affected_placements",
+    "illustrative_pct",
+    "release_status"
+  ],
+  "records": [
+    {
+      "window": "A",
+      "roll": "REFERENCE-DEMO",
+      "setup_ref": "S1",
+      "observed_units": "200",
+      "affected_placements": "4",
+      "illustrative_pct": "2.0",
+      "release_status": "Example counts only"
+    },
+    {
+      "window": "B",
+      "roll": "CANDIDATE-DEMO",
+      "setup_ref": "S2",
+      "observed_units": "800",
+      "affected_placements": "4",
+      "illustrative_pct": "0.5",
+      "release_status": "Example counts only"
+    }
+  ]
+}

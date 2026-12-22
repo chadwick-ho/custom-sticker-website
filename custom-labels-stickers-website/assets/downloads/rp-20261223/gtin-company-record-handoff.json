@@ -1,0 +1,37 @@
+{
+  "example": true,
+  "fields": [
+    "case",
+    "source_number",
+    "lookup_company",
+    "product_data",
+    "owner_action",
+    "print_status"
+  ],
+  "records": [
+    {
+      "case": "Entity relationship unresolved",
+      "source_number": "Buyer-supplied record",
+      "lookup_company": "Different legal name in example",
+      "product_data": "Not reviewed",
+      "owner_action": "Resolve legal entity and assignment with the authorised owner",
+      "print_status": "Hold affected file"
+    },
+    {
+      "case": "Partial product record",
+      "source_number": "Buyer-supplied record",
+      "lookup_company": "Recorded assigning company",
+      "product_data": "Specific net content unavailable",
+      "owner_action": "Obtain controlled item assignment before release",
+      "print_status": "Pending"
+    },
+    {
+      "case": "Item mismatch",
+      "source_number": "Buyer-supplied record",
+      "lookup_company": "Recorded assigning company",
+      "product_data": "Different flavour returned in example",
+      "owner_action": "Resolve source and reapprove exact item",
+      "print_status": "Hold affected file"
+    }
+  ]
+}

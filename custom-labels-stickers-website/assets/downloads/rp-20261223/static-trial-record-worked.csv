@@ -1,0 +1,3 @@
+window,roll,setup_ref,observed_units,affected_placements,illustrative_pct,release_status
+A,REFERENCE-DEMO,S1,200,4,2.0,Example counts only
+B,CANDIDATE-DEMO,S2,800,4,0.5,Example counts only

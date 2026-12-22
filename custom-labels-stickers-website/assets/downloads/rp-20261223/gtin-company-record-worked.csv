@@ -1,0 +1,4 @@
+case,source_number,lookup_company,product_data,owner_action,print_status
+Entity relationship unresolved,Buyer-supplied record,Different legal name in example,Not reviewed,Resolve legal entity and assignment with the authorised owner,Hold affected file
+Partial product record,Buyer-supplied record,Recorded assigning company,Specific net content unavailable,Obtain controlled item assignment before release,Pending
+Item mismatch,Buyer-supplied record,Recorded assigning company,Different flavour returned in example,Resolve source and reapprove exact item,Hold affected file

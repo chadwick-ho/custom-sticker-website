@@ -1,0 +1,41 @@
+{
+  "example": true,
+  "fields": [
+    "scenario",
+    "first_labels",
+    "repeat_labels_each",
+    "repeat_releases",
+    "planned_labels",
+    "total_cost_formula",
+    "condition"
+  ],
+  "records": [
+    {
+      "scenario": "Launch only",
+      "first_labels": "5000",
+      "repeat_labels_each": "5000",
+      "repeat_releases": "0",
+      "planned_labels": "5000",
+      "total_cost_formula": "Actual first order total",
+      "condition": "Quotes share the same scope and currency"
+    },
+    {
+      "scenario": "Launch plus one unchanged repeat",
+      "first_labels": "5000",
+      "repeat_labels_each": "5000",
+      "repeat_releases": "1",
+      "planned_labels": "10000",
+      "total_cost_formula": "Actual first total plus actual repeat total",
+      "condition": "Repeat quote valid and unchanged specified work"
+    },
+    {
+      "scenario": "Launch plus two unchanged repeats",
+      "first_labels": "5000",
+      "repeat_labels_each": "5000",
+      "repeat_releases": "2",
+      "planned_labels": "15000",
+      "total_cost_formula": "Actual first total plus twice actual repeat total",
+      "condition": "Both repeat releases follow their agreed price and scope"
+    }
+  ]
+}
