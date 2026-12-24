@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "case",
+    "formula_source",
+    "ingredient_copy_action",
+    "major_allergen_action",
+    "reviewer",
+    "print_status"
+  ],
+  "records": [
+    {
+      "case": "DEMO-COCONUT",
+      "formula_source": "Actual ingredient records needed",
+      "ingredient_copy_action": "Retain applicable declaration; reviewer checks exemptions",
+      "major_allergen_action": "Review removal from Contains if present",
+      "reviewer": "Qualified product reviewer",
+      "print_status": "Pending"
+    },
+    {
+      "case": "DEMO-SESAME",
+      "formula_source": "Actual ingredient records needed",
+      "ingredient_copy_action": "Resolve ingredient and source wording",
+      "major_allergen_action": "Review required sesame declaration",
+      "reviewer": "Qualified product reviewer",
+      "print_status": "Pending"
+    }
+  ]
+}

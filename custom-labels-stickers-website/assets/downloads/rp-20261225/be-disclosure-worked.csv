@@ -1,0 +1,3 @@
+case,market,formula_ref,decision_owner,disclosure_route,asset_or_text_ref,release_status
+DEMO-A,United States,FORMULA-R1,Responsible food business,Owner selects after evidence review,,Hold artwork
+DEMO-B,United States,FORMULA-R2,Responsible food business,Prior decision must be rechecked after sourcing change,,Pending review

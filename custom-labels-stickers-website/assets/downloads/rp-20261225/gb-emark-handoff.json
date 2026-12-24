@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "case",
+    "source_height_mm",
+    "scale_percent",
+    "final_height_mm",
+    "size_check",
+    "eligibility_status"
+  ],
+  "records": [
+    {
+      "case": "DEMO-75",
+      "source_height_mm": "4.0",
+      "scale_percent": "75",
+      "final_height_mm": "3.0",
+      "size_check": "At3mm minimum; other requirements still open",
+      "eligibility_status": "Not assessed"
+    },
+    {
+      "case": "DEMO-60",
+      "source_height_mm": "4.0",
+      "scale_percent": "60",
+      "final_height_mm": "2.4",
+      "size_check": "Below3mm; enlarge or revise layout",
+      "eligibility_status": "Not assessed"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "case",
+    "roll_order_date",
+    "product_manufactured_and_labeled",
+    "warning_source",
+    "next_owner",
+    "release_status"
+  ],
+  "records": [
+    {
+      "case": "DEMO-STOCK",
+      "roll_order_date": "Before2028",
+      "product_manufactured_and_labeled": "Unknown",
+      "warning_source": "",
+      "next_owner": "Responsible compliance reviewer",
+      "release_status": "Hold affected artwork"
+    },
+    {
+      "case": "DEMO-REORDER",
+      "roll_order_date": "Before2028",
+      "product_manufactured_and_labeled": "Planned2028",
+      "warning_source": "",
+      "next_owner": "Responsible compliance reviewer",
+      "release_status": "Obtain applicable warning release"
+    }
+  ]
+}

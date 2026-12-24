@@ -1,0 +1,3 @@
+case,source_height_mm,scale_percent,final_height_mm,size_check,eligibility_status
+DEMO-75,4.0,75,3.0,At3mm minimum; other requirements still open,Not assessed
+DEMO-60,4.0,60,2.4,Below3mm; enlarge or revise layout,Not assessed

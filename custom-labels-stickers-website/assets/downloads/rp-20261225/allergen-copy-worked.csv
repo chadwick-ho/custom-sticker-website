@@ -1,0 +1,3 @@
+case,formula_source,ingredient_copy_action,major_allergen_action,reviewer,print_status
+DEMO-COCONUT,Actual ingredient records needed,Retain applicable declaration; reviewer checks exemptions,Review removal from Contains if present,Qualified product reviewer,Pending
+DEMO-SESAME,Actual ingredient records needed,Resolve ingredient and source wording,Review required sesame declaration,Qualified product reviewer,Pending

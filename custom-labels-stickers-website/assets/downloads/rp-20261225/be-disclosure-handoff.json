@@ -1,0 +1,32 @@
+{
+  "example": true,
+  "fields": [
+    "case",
+    "market",
+    "formula_ref",
+    "decision_owner",
+    "disclosure_route",
+    "asset_or_text_ref",
+    "release_status"
+  ],
+  "records": [
+    {
+      "case": "DEMO-A",
+      "market": "United States",
+      "formula_ref": "FORMULA-R1",
+      "decision_owner": "Responsible food business",
+      "disclosure_route": "Owner selects after evidence review",
+      "asset_or_text_ref": "",
+      "release_status": "Hold artwork"
+    },
+    {
+      "case": "DEMO-B",
+      "market": "United States",
+      "formula_ref": "FORMULA-R2",
+      "decision_owner": "Responsible food business",
+      "disclosure_route": "Prior decision must be rechecked after sourcing change",
+      "asset_or_text_ref": "",
+      "release_status": "Pending review"
+    }
+  ]
+}
