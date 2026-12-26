@@ -1,0 +1,25 @@
+{
+  "example": true,
+  "fields": [
+    "expected_id",
+    "observed_id",
+    "meaning"
+  ],
+  "records": [
+    {
+      "expected_id": "DEMO-001",
+      "observed_id": "DEMO-001",
+      "meaning": "Matched exact identity"
+    },
+    {
+      "expected_id": "DEMO-002",
+      "observed_id": "DEMO-003",
+      "meaning": "One missing and duplicated observed identity"
+    },
+    {
+      "expected_id": "DEMO-003",
+      "observed_id": "DEMO-003",
+      "meaning": "Counts alone cannot resolve the error"
+    }
+  ]
+}

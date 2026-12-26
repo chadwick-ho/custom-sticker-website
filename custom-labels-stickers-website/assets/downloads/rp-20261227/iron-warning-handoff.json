@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "case",
+    "form",
+    "layer",
+    "copy_source",
+    "next_check",
+    "release"
+  ],
+  "records": [
+    {
+      "case": "DEMO-BOTTLE",
+      "form": "Solid oral iron-source supplement",
+      "layer": "Bottle plus retail carton",
+      "copy_source": "",
+      "next_check": "Reviewer approves exact warning on both layouts",
+      "release": "Pending"
+    },
+    {
+      "case": "DEMO-UNIT",
+      "form": "Solid oral iron-source supplement",
+      "layer": "Printed unit-dose material",
+      "copy_source": "",
+      "next_check": "Review warning retention through actual opening",
+      "release": "Pending"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+case,container_capacity_ml,route_question,missing_evidence,owner,print_release
+DEMO-10,10,Can full-label fold-back/pull-out/tag be used?,Feasibility and approved label allocation,Responsible chemical supplier,Hold
+DEMO-3,3,Does any label interfere with normal use?,Specific interference evidence plus outer-pack allocation,Responsible chemical supplier,Hold

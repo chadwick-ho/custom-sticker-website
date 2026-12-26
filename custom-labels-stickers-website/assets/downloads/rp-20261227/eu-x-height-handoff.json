@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "case",
+    "source_x_height_mm",
+    "layout_scale_percent",
+    "final_x_height_mm",
+    "review_condition",
+    "result"
+  ],
+  "records": [
+    {
+      "case": "DEMO-FULL",
+      "source_x_height_mm": "1.20",
+      "layout_scale_percent": "100",
+      "final_x_height_mm": "1.20",
+      "review_condition": "Assume applicable minimum1.20 mm for example",
+      "result": "At minimum; other checks open"
+    },
+    {
+      "case": "DEMO-SMALLER",
+      "source_x_height_mm": "1.20",
+      "layout_scale_percent": "90",
+      "final_x_height_mm": "1.08",
+      "review_condition": "Same assumed1.20 mm minimum",
+      "result": "Below minimum; revise layout"
+    }
+  ]
+}

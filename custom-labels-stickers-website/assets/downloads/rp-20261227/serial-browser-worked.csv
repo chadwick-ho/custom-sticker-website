@@ -1,0 +1,4 @@
+expected_id,observed_id,meaning
+DEMO-001,DEMO-001,Matched exact identity
+DEMO-002,DEMO-003,One missing and duplicated observed identity
+DEMO-003,DEMO-003,Counts alone cannot resolve the error

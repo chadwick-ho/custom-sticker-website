@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "case",
+    "container_capacity_ml",
+    "route_question",
+    "missing_evidence",
+    "owner",
+    "print_release"
+  ],
+  "records": [
+    {
+      "case": "DEMO-10",
+      "container_capacity_ml": "10",
+      "route_question": "Can full-label fold-back/pull-out/tag be used?",
+      "missing_evidence": "Feasibility and approved label allocation",
+      "owner": "Responsible chemical supplier",
+      "print_release": "Hold"
+    },
+    {
+      "case": "DEMO-3",
+      "container_capacity_ml": "3",
+      "route_question": "Does any label interfere with normal use?",
+      "missing_evidence": "Specific interference evidence plus outer-pack allocation",
+      "owner": "Responsible chemical supplier",
+      "print_release": "Hold"
+    }
+  ]
+}
