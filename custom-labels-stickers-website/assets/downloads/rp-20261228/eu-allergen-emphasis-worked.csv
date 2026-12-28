@@ -1,0 +1,3 @@
+case,source_copy,emphasis_map,next_check,status
+DEMO-EN,Approved English source needed,Owner identifies exact words,Retain type distinction in final export,Pending
+DEMO-LANG,Approved translated source needed,Language-specific mapping needed,Recheck word identity and applied legibility,Pending

@@ -1,0 +1,26 @@
+{
+  "example": true,
+  "fields": [
+    "case",
+    "example_mg_per_unit",
+    "daily_units",
+    "example_daily_mg",
+    "release"
+  ],
+  "records": [
+    {
+      "case": "DEMO-ONE",
+      "example_mg_per_unit": "50",
+      "daily_units": "1",
+      "example_daily_mg": "50",
+      "release": "Illustrative only"
+    },
+    {
+      "case": "DEMO-TWO",
+      "example_mg_per_unit": "50",
+      "daily_units": "2",
+      "example_daily_mg": "100",
+      "release": "Illustrative only"
+    }
+  ]
+}

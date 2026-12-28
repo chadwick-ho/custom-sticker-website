@@ -1,0 +1,26 @@
+{
+  "example": true,
+  "fields": [
+    "case",
+    "printed_date_basis",
+    "lot_question",
+    "owner",
+    "status"
+  ],
+  "records": [
+    {
+      "case": "DEMO-MY",
+      "printed_date_basis": "Month/year",
+      "lot_question": "Separate lot indication still to review",
+      "owner": "Food business owner",
+      "status": "Pending"
+    },
+    {
+      "case": "DEMO-DM",
+      "printed_date_basis": "Uncoded day/month",
+      "lot_question": "Check date-based alternative and lot records",
+      "owner": "Food business owner",
+      "status": "Pending"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "example": true,
+  "fields": [
+    "case",
+    "source_copy",
+    "emphasis_map",
+    "next_check",
+    "status"
+  ],
+  "records": [
+    {
+      "case": "DEMO-EN",
+      "source_copy": "Approved English source needed",
+      "emphasis_map": "Owner identifies exact words",
+      "next_check": "Retain type distinction in final export",
+      "status": "Pending"
+    },
+    {
+      "case": "DEMO-LANG",
+      "source_copy": "Approved translated source needed",
+      "emphasis_map": "Language-specific mapping needed",
+      "next_check": "Recheck word identity and applied legibility",
+      "status": "Pending"
+    }
+  ]
+}
