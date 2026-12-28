@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "illustrative_case",
+    "added_sugar_and_sweetener_status",
+    "ingredient_naming_source",
+    "added_polyol_percentage_source",
+    "owner_action",
+    "release_status"
+  ],
+  "records": [
+    {
+      "illustrative_case": "DEMO-A",
+      "added_sugar_and_sweetener_status": "Sweetener confirmed; added sugar unresolved",
+      "ingredient_naming_source": "Formula owner must supply approved names",
+      "added_polyol_percentage_source": "Owner must supply actual formulation basis",
+      "owner_action": "Resolve all three copy zones before print",
+      "release_status": "HOLD"
+    },
+    {
+      "illustrative_case": "DEMO-B",
+      "added_sugar_and_sweetener_status": "Owner confirms both added sugar and sweetener",
+      "ingredient_naming_source": "Accepted ingredient copy revision B",
+      "added_polyol_percentage_source": "Owner assessment attached; outcome not supplied here",
+      "owner_action": "Attach accepted name statement and any applicable warnings to file B",
+      "release_status": "PENDING COMPLETE APPROVAL"
+    }
+  ]
+}
