@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "example_panel",
+    "statement_reference",
+    "disclaimer_reference",
+    "placement_review",
+    "type_review",
+    "release_state"
+  ],
+  "records": [
+    {
+      "example_panel": "DEMO-FRONT",
+      "statement_reference": "Owner-approved statement A source required",
+      "disclaimer_reference": "Exact singular/plural wording required",
+      "placement_review": "Map adjacent or same-panel linked location",
+      "type_review": "Check boldface and applicable final printed size",
+      "release_state": "HOLD FOR QUALIFIED REVIEW"
+    },
+    {
+      "example_panel": "DEMO-BACK",
+      "statement_reference": "Owner-approved statement B source required",
+      "disclaimer_reference": "Matching panel copy required",
+      "placement_review": "Do not rely on a front-only disclaimer",
+      "type_review": "Check final export and actual-size proof",
+      "release_state": "HOLD FOR QUALIFIED REVIEW"
+    }
+  ]
+}

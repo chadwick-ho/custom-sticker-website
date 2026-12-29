@@ -1,0 +1,3 @@
+case,rate_unit,pieces_per_unit,quoted_quantity,interpretation
+DEMO-ROLL,roll,2500,5000,"Use supplied roll rate divided by2500, then times5000"
+DEMO-SHEET,sheet,20,5000,"Use supplied sheet rate divided by20, then times5000"

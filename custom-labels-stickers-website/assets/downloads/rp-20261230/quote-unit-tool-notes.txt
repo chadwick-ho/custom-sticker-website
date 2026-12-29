@@ -1,0 +1,1 @@
+Fictional packing quantities only, not RP quotes. The browser tool starts empty and requires actual offered rates and matching currency. It computes print-rate arithmetic for the quantity covered by both offers, not a complete invoice, usable label count or machine compatibility.

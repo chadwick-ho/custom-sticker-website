@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "case",
+    "design_requirement",
+    "quoted_piece_minimum",
+    "quantity_check",
+    "value_or_charge_check",
+    "next_action"
+  ],
+  "records": [
+    {
+      "case": "DEMO-WRAP",
+      "design_requirement": "1200 pieces",
+      "quoted_piece_minimum": "250 per design",
+      "quantity_check": "Meets this fictional piece minimum",
+      "value_or_charge_check": "Separate written value/charge rule still required",
+      "next_action": "Request accepted quantity and complete price terms"
+    },
+    {
+      "case": "DEMO-TRIAL",
+      "design_requirement": "100 pieces",
+      "quoted_piece_minimum": "250 per design",
+      "quantity_check": "Below this fictional piece minimum",
+      "value_or_charge_check": "Do not assume a higher payment waives quantity",
+      "next_action": "Ask whether an alternative small-run offer is available"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+case,design_requirement,quoted_piece_minimum,quantity_check,value_or_charge_check,next_action
+DEMO-WRAP,1200 pieces,250 per design,Meets this fictional piece minimum,Separate written value/charge rule still required,Request accepted quantity and complete price terms
+DEMO-TRIAL,100 pieces,250 per design,Below this fictional piece minimum,Do not assume a higher payment waives quantity,Ask whether an alternative small-run offer is available

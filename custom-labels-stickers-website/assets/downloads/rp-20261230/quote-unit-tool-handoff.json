@@ -1,0 +1,26 @@
+{
+  "example": true,
+  "fields": [
+    "case",
+    "rate_unit",
+    "pieces_per_unit",
+    "quoted_quantity",
+    "interpretation"
+  ],
+  "records": [
+    {
+      "case": "DEMO-ROLL",
+      "rate_unit": "roll",
+      "pieces_per_unit": "2500",
+      "quoted_quantity": "5000",
+      "interpretation": "Use supplied roll rate divided by2500, then times5000"
+    },
+    {
+      "case": "DEMO-SHEET",
+      "rate_unit": "sheet",
+      "pieces_per_unit": "20",
+      "quoted_quantity": "5000",
+      "interpretation": "Use supplied sheet rate divided by20, then times5000"
+    }
+  ]
+}
