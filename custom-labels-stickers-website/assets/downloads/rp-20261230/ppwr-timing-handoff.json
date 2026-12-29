@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "illustrative_case",
+    "print_file",
+    "market_release_basis",
+    "future_sorting_area",
+    "owner_next_action",
+    "state"
+  ],
+  "records": [
+    {
+      "illustrative_case": "DEMO-CURRENT",
+      "print_file": "Current approved file reference required",
+      "market_release_basis": "Reviewer confirms actual destination and packaging release dates",
+      "future_sorting_area": "Planning reference kept separate from current print content",
+      "owner_next_action": "Confirm present copy and quantities for the identified run",
+      "state": "HOLD UNTIL ACTUAL APPROVAL"
+    },
+    {
+      "illustrative_case": "DEMO-FUTURE",
+      "print_file": "Future layout draft only",
+      "market_release_basis": "Applicable acts/date and full pack assessment required",
+      "future_sorting_area": "Reserved planning block; no official mark supplied",
+      "owner_next_action": "Approve exact new artwork and any stock disposition separately",
+      "state": "NOT A PRODUCTION RELEASE"
+    }
+  ]
+}
