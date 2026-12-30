@@ -1,0 +1,26 @@
+{
+  "example": true,
+  "fields": [
+    "example_route",
+    "required_source_fields",
+    "additional_channel",
+    "owner_confirmation",
+    "proof_action"
+  ],
+  "records": [
+    {
+      "example_route": "DEMO-US-MAIL",
+      "required_source_fields": "Actual US street or P.O.box; city; state; ZIP from approved source",
+      "additional_channel": "Email may be additional",
+      "owner_confirmation": "Responsible person confirms reports can reach the receiving process",
+      "proof_action": "Compare all source fields and line breaks; do not substitute invoice address"
+    },
+    {
+      "example_route": "DEMO-US-PHONE",
+      "required_source_fields": "Actual domestic phone including area code from approved source",
+      "additional_channel": "Website may be additional",
+      "owner_confirmation": "Responsible person confirms the receiving process and current number",
+      "proof_action": "Match every digit and punctuation after final export; do not invent a number"
+    }
+  ]
+}

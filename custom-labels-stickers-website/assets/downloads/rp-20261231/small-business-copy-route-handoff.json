@@ -1,0 +1,26 @@
+{
+  "example": true,
+  "fields": [
+    "example",
+    "available_record",
+    "what_it_cannot_establish",
+    "missing_decision",
+    "purchasing_action"
+  ],
+  "records": [
+    {
+      "example": "DEMO-TRIAL",
+      "available_record": "Purchase order for 200 labels",
+      "what_it_cannot_establish": "Firm sales; affiliated employee count; product sales period; claim status",
+      "missing_decision": "Actual eligibility and any notice requirements",
+      "purchasing_action": "Retain controlled draft; request qualified decision before omitting panel"
+    },
+    {
+      "example": "DEMO-REPEAT",
+      "available_record": "Prior artwork without Facts panel",
+      "what_it_cannot_establish": "Continued eligibility for the next period or revised advertising",
+      "missing_decision": "Current documented basis and approved remaining label copy",
+      "purchasing_action": "Recheck copy route before repeating the old print file"
+    }
+  ]
+}

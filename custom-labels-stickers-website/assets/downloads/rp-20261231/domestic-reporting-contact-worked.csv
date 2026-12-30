@@ -1,0 +1,3 @@
+example_route,required_source_fields,additional_channel,owner_confirmation,proof_action
+DEMO-US-MAIL,Actual US street or P.O.box; city; state; ZIP from approved source,Email may be additional,Responsible person confirms reports can reach the receiving process,Compare all source fields and line breaks; do not substitute invoice address
+DEMO-US-PHONE,Actual domestic phone including area code from approved source,Website may be additional,Responsible person confirms the receiving process and current number,Match every digit and punctuation after final export; do not invent a number

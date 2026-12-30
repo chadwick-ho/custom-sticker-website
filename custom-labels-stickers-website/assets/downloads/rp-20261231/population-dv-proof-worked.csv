@@ -1,0 +1,3 @@
+example,amount_basis,intended_group_reference,vitamin_c_reference_mg,illustrative_amount_mg,arithmetic_percent,production_action
+DEMO-ADULT,Fictional same-amount arithmetic only,Adults and children 4 years or older,90,9,10,Request exact approved SKU population heading and display values
+DEMO-YOUNG-CHILD,Fictional same-amount arithmetic only,Children 1 through 3 years,15,9,60,Do not copy adult percentage; qualified reviewer must settle actual product and panel

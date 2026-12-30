@@ -1,0 +1,32 @@
+{
+  "example": true,
+  "fields": [
+    "example",
+    "amount_basis",
+    "intended_group_reference",
+    "vitamin_c_reference_mg",
+    "illustrative_amount_mg",
+    "arithmetic_percent",
+    "production_action"
+  ],
+  "records": [
+    {
+      "example": "DEMO-ADULT",
+      "amount_basis": "Fictional same-amount arithmetic only",
+      "intended_group_reference": "Adults and children 4 years or older",
+      "vitamin_c_reference_mg": "90",
+      "illustrative_amount_mg": "9",
+      "arithmetic_percent": "10",
+      "production_action": "Request exact approved SKU population heading and display values"
+    },
+    {
+      "example": "DEMO-YOUNG-CHILD",
+      "amount_basis": "Fictional same-amount arithmetic only",
+      "intended_group_reference": "Children 1 through 3 years",
+      "vitamin_c_reference_mg": "15",
+      "illustrative_amount_mg": "9",
+      "arithmetic_percent": "60",
+      "production_action": "Do not copy adult percentage; qualified reviewer must settle actual product and panel"
+    }
+  ]
+}
