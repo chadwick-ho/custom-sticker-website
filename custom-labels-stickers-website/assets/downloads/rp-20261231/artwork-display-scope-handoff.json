@@ -1,0 +1,26 @@
+{
+  "example": true,
+  "fields": [
+    "example",
+    "production_scope",
+    "proposed_public_use",
+    "unresolved_field",
+    "next_action"
+  ],
+  "records": [
+    {
+      "example": "DEMO-LAUNCH",
+      "production_scope": "Identified label revision for an agreed print job",
+      "proposed_public_use": "Supplier portfolio photograph before launch",
+      "unresolved_field": "Named approver; exact image; channel; release timing",
+      "next_action": "Keep public-display decision pending; obtain agreed scope before sharing image"
+    },
+    {
+      "example": "DEMO-LIVE-SKU",
+      "production_scope": "Released product artwork for a repeat print",
+      "proposed_public_use": "Photo also includes unreleased variant and job notes",
+      "unresolved_field": "Which actual contents may appear and who can approve them",
+      "next_action": "Return marked proposed image; review all visible details separately from print proof"
+    }
+  ]
+}
