@@ -1,0 +1,3 @@
+example,C_percent,M_percent,Y_percent,K_percent,CMYK_sum_percent,fictional_threshold_percent,arithmetic_comparison,next_action
+DEMO-A,40,30,20,100,190,250,Does not exceed fictional threshold,"Confirm actual limit,scope and final export;no production approval implied"
+DEMO-B,70,60,50,100,280,250,Exceeds fictional threshold,Return marked actual file location to prepress;agree correction and reproof

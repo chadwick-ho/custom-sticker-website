@@ -1,0 +1,38 @@
+{
+  "example": true,
+  "fields": [
+    "example",
+    "C_percent",
+    "M_percent",
+    "Y_percent",
+    "K_percent",
+    "CMYK_sum_percent",
+    "fictional_threshold_percent",
+    "arithmetic_comparison",
+    "next_action"
+  ],
+  "records": [
+    {
+      "example": "DEMO-A",
+      "C_percent": "40",
+      "M_percent": "30",
+      "Y_percent": "20",
+      "K_percent": "100",
+      "CMYK_sum_percent": "190",
+      "fictional_threshold_percent": "250",
+      "arithmetic_comparison": "Does not exceed fictional threshold",
+      "next_action": "Confirm actual limit,scope and final export;no production approval implied"
+    },
+    {
+      "example": "DEMO-B",
+      "C_percent": "70",
+      "M_percent": "60",
+      "Y_percent": "50",
+      "K_percent": "100",
+      "CMYK_sum_percent": "280",
+      "fictional_threshold_percent": "250",
+      "arithmetic_comparison": "Exceeds fictional threshold",
+      "next_action": "Return marked actual file location to prepress;agree correction and reproof"
+    }
+  ]
+}

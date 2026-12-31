@@ -1,0 +1,1 @@
+Fictional CMYK arithmetic only:40+30+20+100=190;70+60+50+100=280.250percent is invented for this comparison,not an RP/industry threshold or a recommended ink recipe. It concerns fourprocessvalues atone location,not surfacearea,inkthickness or allpossibleinks. Actualpress/material/outputscope andlimit must beconfirmed byconverter;wholefile/physicalqualitynotapproved.
