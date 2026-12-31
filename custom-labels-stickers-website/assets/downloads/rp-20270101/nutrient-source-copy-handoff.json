@@ -1,0 +1,26 @@
+{
+  "example": true,
+  "fields": [
+    "example",
+    "incoming_information",
+    "unresolved_basis",
+    "next_action",
+    "release_state"
+  ],
+  "records": [
+    {
+      "example": "DEMO-SOURCE-SHEET",
+      "incoming_information": "Supplier record names calcium carbonate and its compound weight",
+      "unresolved_basis": "Reviewer-approved calcium declaration absent",
+      "next_action": "Request final nutrient amount,unit,serving basis and source wording; do not copy the compound-weight field",
+      "release_state": "HOLD"
+    },
+    {
+      "example": "DEMO-RELEASED-COPY",
+      "incoming_information": "Approved nutrient row and source statement have identified revisions",
+      "unresolved_basis": "Proof must preserve each field and association",
+      "next_action": "Compare nutrient amount and full source wording to accepted copy,including parentheses and line breaks",
+      "release_state": "AWAITING PROOF COMPARISON"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "example": true,
+  "fields": [
+    "example",
+    "proposed_change",
+    "missing_input",
+    "hold_point",
+    "next_action"
+  ],
+  "records": [
+    {
+      "example": "DEMO-FRONT",
+      "proposed_change": "Spanish marketing phrase proposed on a US retail supplement",
+      "missing_input": "Reviewer decision on101.15(c) scope and complete required-language copy",
+      "hold_point": "Do not release by translating the front phrase alone",
+      "next_action": "Return complete block list,approved translations and placement instructions"
+    },
+    {
+      "example": "DEMO-REPEAT",
+      "proposed_change": "A bilingual copy set exists but ingredient source changed",
+      "missing_input": "Affected source and translated blocks with revision approvals",
+      "hold_point": "Do not assume old translation remains released",
+      "next_action": "Apply language-dependency/version-control guide and review whole actual-size proof"
+    }
+  ]
+}
