@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "example",
+    "wet_g_per_m2",
+    "solids_mass_percent",
+    "illustrative_dry_g_per_m2",
+    "basis_assumption",
+    "next_action"
+  ],
+  "records": [
+    {
+      "example": "DEMO-A",
+      "wet_g_per_m2": "40",
+      "solids_mass_percent": "50",
+      "illustrative_dry_g_per_m2": "20",
+      "basis_assumption": "Stated solids fully retained in the simplified example",
+      "next_action": "Request provider-defined dry-coat specification and actual method before comparison"
+    },
+    {
+      "example": "DEMO-B",
+      "wet_g_per_m2": "30",
+      "solids_mass_percent": "70",
+      "illustrative_dry_g_per_m2": "21",
+      "basis_assumption": "Same simplified mass-balance assumption",
+      "next_action": "Keep chemistry,coverage area, method and finished-label performance separate"
+    }
+  ]
+}

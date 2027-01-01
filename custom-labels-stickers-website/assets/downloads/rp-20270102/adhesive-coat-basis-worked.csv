@@ -1,0 +1,3 @@
+example,wet_g_per_m2,solids_mass_percent,illustrative_dry_g_per_m2,basis_assumption,next_action
+DEMO-A,40,50,20,Stated solids fully retained in the simplified example,Request provider-defined dry-coat specification and actual method before comparison
+DEMO-B,30,70,21,Same simplified mass-balance assumption,"Keep chemistry,coverage area, method and finished-label performance separate"

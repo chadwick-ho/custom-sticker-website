@@ -1,0 +1,29 @@
+{
+  "example": true,
+  "fields": [
+    "example",
+    "reported_gloss_units",
+    "geometry_degrees",
+    "specimen",
+    "comparison_status",
+    "next_action"
+  ],
+  "records": [
+    {
+      "example": "DEMO-A",
+      "reported_gloss_units": "12",
+      "geometry_degrees": "60",
+      "specimen": "Provider must identify finished region and presentation",
+      "comparison_status": "Unranked against a different-angle report",
+      "next_action": "Request comparable geometry and specimen basis"
+    },
+    {
+      "example": "DEMO-B",
+      "reported_gloss_units": "18",
+      "geometry_degrees": "85",
+      "specimen": "Provider must identify finished region and presentation",
+      "comparison_status": "No conversion or material approval",
+      "next_action": "Retain exact report and request matched-scope evidence"
+    }
+  ]
+}

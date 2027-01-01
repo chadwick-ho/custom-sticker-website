@@ -1,0 +1,3 @@
+example,reported_gloss_units,geometry_degrees,specimen,comparison_status,next_action
+DEMO-A,12,60,Provider must identify finished region and presentation,Unranked against a different-angle report,Request comparable geometry and specimen basis
+DEMO-B,18,85,Provider must identify finished region and presentation,No conversion or material approval,Retain exact report and request matched-scope evidence
